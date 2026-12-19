@@ -1,0 +1,6 @@
+{
+  "name": "KinoFlow",
+  "description": "Next-generation video and shorts sharing platform with adaptive playback, creator studio, monetization ledger, live streaming chat, ads manager, and admin control panel.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
